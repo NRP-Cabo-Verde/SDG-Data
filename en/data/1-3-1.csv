@@ -1,124 +1,124 @@
-Year,SERIES,SEX,AGE,Value
-2016,SI_COV_BENFTS,,,43.6
-2017,SI_COV_BENFTS,,,46.0
-2018,SI_COV_BENFTS,,,48.4
-2019,SI_COV_BENFTS,,,50.0
-2020,SI_COV_BENFTS,,,51.5
-2021,SI_COV_BENFTS,,,57.0
-2022,SI_COV_BENFTS,,,58.1
-2023,SI_COV_BENFTS,,,60.3
-2024,SI_COV_BENFTS,,,61.5
-2016,SI_COV_BENFTS,M,,43.4
-2017,SI_COV_BENFTS,M,,45.3
-2018,SI_COV_BENFTS,M,,46.9
-2019,SI_COV_BENFTS,M,,48.5
-2020,SI_COV_BENFTS,M,,48.4
-2021,SI_COV_BENFTS,M,,55.8
-2022,SI_COV_BENFTS,M,,56.3
-2023,SI_COV_BENFTS,M,,58.4
-2024,SI_COV_BENFTS,M,,60.1
-2016,SI_COV_BENFTS,F,,43.9
-2017,SI_COV_BENFTS,F,,46.8
-2018,SI_COV_BENFTS,F,,49.9
-2019,SI_COV_BENFTS,F,,51.6
-2020,SI_COV_BENFTS,F,,54.6
-2021,SI_COV_BENFTS,F,,58.2
-2022,SI_COV_BENFTS,F,,60.0
-2023,SI_COV_BENFTS,F,,62.2
-2024,SI_COV_BENFTS,F,,62.9
-2016,SI_COV_BENFTS,,Y_GE60,70.9
-2017,SI_COV_BENFTS,,Y_GE60,72.3
-2018,SI_COV_BENFTS,,Y_GE60,72.6
-2019,SI_COV_BENFTS,,Y_GE60,66.3
-2020,SI_COV_BENFTS,,Y_GE60,69.8
-2021,SI_COV_BENFTS,,Y_GE60,76.5
-2022,SI_COV_BENFTS,,Y_GE60,71.7
-2023,SI_COV_BENFTS,,Y_GE60,76.7
-2024,SI_COV_BENFTS,,Y_GE60,76.7
-2016,SI_COV_BENFTS,M,Y_GE60,80.7
-2017,SI_COV_BENFTS,M,Y_GE60,85.4
-2018,SI_COV_BENFTS,M,Y_GE60,70.8
-2019,SI_COV_BENFTS,M,Y_GE60,64.2
-2020,SI_COV_BENFTS,M,Y_GE60,65.8
-2021,SI_COV_BENFTS,M,Y_GE60,75.5
-2022,SI_COV_BENFTS,M,Y_GE60,68.4
-2023,SI_COV_BENFTS,M,Y_GE60,74.0
-2024,SI_COV_BENFTS,M,Y_GE60,75.0
-2016,SI_COV_BENFTS,F,Y_GE60,64.5
-2017,SI_COV_BENFTS,F,Y_GE60,64.3
-2018,SI_COV_BENFTS,F,Y_GE60,73.7
-2019,SI_COV_BENFTS,F,Y_GE60,67.8
-2020,SI_COV_BENFTS,F,Y_GE60,72.7
-2021,SI_COV_BENFTS,F,Y_GE60,77.3
-2022,SI_COV_BENFTS,F,Y_GE60,74.0
-2023,SI_COV_BENFTS,F,Y_GE60,78.6
-2024,SI_COV_BENFTS,F,Y_GE60,77.9
-2016,SI_COV_CHLD,,Y0T14,32.9
-2017,SI_COV_CHLD,,Y0T14,35.6
-2018,SI_COV_CHLD,,Y0T14,38.8
-2019,SI_COV_CHLD,,Y0T14,41.5
-2020,SI_COV_CHLD,,Y0T14,42.3
-2021,SI_COV_CHLD,,Y0T14,44.4
-2022,SI_COV_CHLD,,Y0T14,47.4
-2023,SI_COV_CHLD,,Y0T14,47.8
-2024,SI_COV_CHLD,,Y0T14,47.6
-2016,SI_COV_CHLD,M,Y0T14,29.5
-2017,SI_COV_CHLD,M,Y0T14,31.9
-2018,SI_COV_CHLD,M,Y0T14,34.6
-2019,SI_COV_CHLD,M,Y0T14,36.3
-2020,SI_COV_CHLD,M,Y0T14,37.1
-2021,SI_COV_CHLD,M,Y0T14,46.9
-2022,SI_COV_CHLD,M,Y0T14,49.5
-2023,SI_COV_CHLD,M,Y0T14,49.9
-2024,SI_COV_CHLD,M,Y0T14,49.7
-2016,SI_COV_CHLD,F,Y0T14,36.5
-2017,SI_COV_CHLD,F,Y0T14,39.7
-2018,SI_COV_CHLD,F,Y0T14,43.4
-2019,SI_COV_CHLD,F,Y0T14,47.4
-2020,SI_COV_CHLD,F,Y0T14,48.1
-2021,SI_COV_CHLD,F,Y0T14,41.8
-2022,SI_COV_CHLD,F,Y0T14,45.2
-2023,SI_COV_CHLD,F,Y0T14,45.6
-2024,SI_COV_CHLD,F,Y0T14,45.5
-2018,SI_COV_UEMP,,Y15T64,0.9
-2019,SI_COV_UEMP,,Y15T64,3.3
-2020,SI_COV_UEMP,,Y15T64,7.3
-2021,SI_COV_UEMP,,Y15T64,7.1
-2022,SI_COV_UEMP,,Y15T64,3.2
-2023,SI_COV_UEMP,,Y15T64,6.0
-2024,SI_COV_UEMP,,Y15T64,8.4
-2018,SI_COV_UEMP,M,Y15T64,1.1
-2019,SI_COV_UEMP,M,Y15T64,3.3
-2020,SI_COV_UEMP,M,Y15T64,7.5
-2021,SI_COV_UEMP,M,Y15T64,7.5
-2022,SI_COV_UEMP,M,Y15T64,3.7
-2023,SI_COV_UEMP,M,Y15T64,6.1
-2024,SI_COV_UEMP,M,Y15T64,7.0
-2018,SI_COV_UEMP,F,Y15T64,0.7
-2019,SI_COV_UEMP,F,Y15T64,3.4
-2020,SI_COV_UEMP,F,Y15T64,7.1
-2021,SI_COV_UEMP,F,Y15T64,8.2
-2022,SI_COV_UEMP,F,Y15T64,2.8
-2023,SI_COV_UEMP,F,Y15T64,5.8
-2024,SI_COV_UEMP,F,Y15T64,10.0
-2016,SI_COV_MATNL,F,,13.2
-2017,SI_COV_MATNL,F,,15.8
-2018,SI_COV_MATNL,F,,19.5
-2019,SI_COV_MATNL,F,,22.3
-2020,SI_COV_MATNL,F,,20.5
-2021,SI_COV_MATNL,F,,21.0
-2022,SI_COV_MATNL,F,,22.3
-2023,SI_COV_MATNL,F,,21.2
-2024,SI_COV_MATNL,F,,26.7
-2021,SI_COV_DISAB,,,12.3
-2022,SI_COV_DISAB,,,11.8
-2023,SI_COV_DISAB,,,14.1
-2024,SI_COV_DISAB,,,14.7
-2021,SI_COV_DISAB,M,,17.3
-2022,SI_COV_DISAB,M,,16.1
-2023,SI_COV_DISAB,M,,19.0
-2024,SI_COV_DISAB,M,,19.7
-2021,SI_COV_DISAB,F,,9.3
-2022,SI_COV_DISAB,F,,9.2
-2023,SI_COV_DISAB,F,,11.1
-2024,SI_COV_DISAB,F,,11.6
+Year,SERIES,Sex,Age,Value
+2016,Proportion of population covered by at least one social protection benefit [1.3.1],,,43.6
+2017,Proportion of population covered by at least one social protection benefit [1.3.1],,,46.0
+2018,Proportion of population covered by at least one social protection benefit [1.3.1],,,48.4
+2019,Proportion of population covered by at least one social protection benefit [1.3.1],,,50.0
+2020,Proportion of population covered by at least one social protection benefit [1.3.1],,,51.5
+2021,Proportion of population covered by at least one social protection benefit [1.3.1],,,57.0
+2022,Proportion of population covered by at least one social protection benefit [1.3.1],,,58.1
+2023,Proportion of population covered by at least one social protection benefit [1.3.1],,,60.3
+2024,Proportion of population covered by at least one social protection benefit [1.3.1],,,61.5
+2016,Proportion of population covered by at least one social protection benefit [1.3.1],Male,,43.4
+2017,Proportion of population covered by at least one social protection benefit [1.3.1],Male,,45.3
+2018,Proportion of population covered by at least one social protection benefit [1.3.1],Male,,46.9
+2019,Proportion of population covered by at least one social protection benefit [1.3.1],Male,,48.5
+2020,Proportion of population covered by at least one social protection benefit [1.3.1],Male,,48.4
+2021,Proportion of population covered by at least one social protection benefit [1.3.1],Male,,55.8
+2022,Proportion of population covered by at least one social protection benefit [1.3.1],Male,,56.3
+2023,Proportion of population covered by at least one social protection benefit [1.3.1],Male,,58.4
+2024,Proportion of population covered by at least one social protection benefit [1.3.1],Male,,60.1
+2016,Proportion of population covered by at least one social protection benefit [1.3.1],Female,,43.9
+2017,Proportion of population covered by at least one social protection benefit [1.3.1],Female,,46.8
+2018,Proportion of population covered by at least one social protection benefit [1.3.1],Female,,49.9
+2019,Proportion of population covered by at least one social protection benefit [1.3.1],Female,,51.6
+2020,Proportion of population covered by at least one social protection benefit [1.3.1],Female,,54.6
+2021,Proportion of population covered by at least one social protection benefit [1.3.1],Female,,58.2
+2022,Proportion of population covered by at least one social protection benefit [1.3.1],Female,,60.0
+2023,Proportion of population covered by at least one social protection benefit [1.3.1],Female,,62.2
+2024,Proportion of population covered by at least one social protection benefit [1.3.1],Female,,62.9
+2016,Proportion of population covered by at least one social protection benefit [1.3.1],,60 years old and over,70.9
+2017,Proportion of population covered by at least one social protection benefit [1.3.1],,60 years old and over,72.3
+2018,Proportion of population covered by at least one social protection benefit [1.3.1],,60 years old and over,72.6
+2019,Proportion of population covered by at least one social protection benefit [1.3.1],,60 years old and over,66.3
+2020,Proportion of population covered by at least one social protection benefit [1.3.1],,60 years old and over,69.8
+2021,Proportion of population covered by at least one social protection benefit [1.3.1],,60 years old and over,76.5
+2022,Proportion of population covered by at least one social protection benefit [1.3.1],,60 years old and over,71.7
+2023,Proportion of population covered by at least one social protection benefit [1.3.1],,60 years old and over,76.7
+2024,Proportion of population covered by at least one social protection benefit [1.3.1],,60 years old and over,76.7
+2016,Proportion of population covered by at least one social protection benefit [1.3.1],Male,60 years old and over,80.7
+2017,Proportion of population covered by at least one social protection benefit [1.3.1],Male,60 years old and over,85.4
+2018,Proportion of population covered by at least one social protection benefit [1.3.1],Male,60 years old and over,70.8
+2019,Proportion of population covered by at least one social protection benefit [1.3.1],Male,60 years old and over,64.2
+2020,Proportion of population covered by at least one social protection benefit [1.3.1],Male,60 years old and over,65.8
+2021,Proportion of population covered by at least one social protection benefit [1.3.1],Male,60 years old and over,75.5
+2022,Proportion of population covered by at least one social protection benefit [1.3.1],Male,60 years old and over,68.4
+2023,Proportion of population covered by at least one social protection benefit [1.3.1],Male,60 years old and over,74.0
+2024,Proportion of population covered by at least one social protection benefit [1.3.1],Male,60 years old and over,75.0
+2016,Proportion of population covered by at least one social protection benefit [1.3.1],Female,60 years old and over,64.5
+2017,Proportion of population covered by at least one social protection benefit [1.3.1],Female,60 years old and over,64.3
+2018,Proportion of population covered by at least one social protection benefit [1.3.1],Female,60 years old and over,73.7
+2019,Proportion of population covered by at least one social protection benefit [1.3.1],Female,60 years old and over,67.8
+2020,Proportion of population covered by at least one social protection benefit [1.3.1],Female,60 years old and over,72.7
+2021,Proportion of population covered by at least one social protection benefit [1.3.1],Female,60 years old and over,77.3
+2022,Proportion of population covered by at least one social protection benefit [1.3.1],Female,60 years old and over,74.0
+2023,Proportion of population covered by at least one social protection benefit [1.3.1],Female,60 years old and over,78.6
+2024,Proportion of population covered by at least one social protection benefit [1.3.1],Female,60 years old and over,77.9
+2016,Proportion of children/households receiving child/family cash benefit [1.3.1],,under 15 years old,32.9
+2017,Proportion of children/households receiving child/family cash benefit [1.3.1],,under 15 years old,35.6
+2018,Proportion of children/households receiving child/family cash benefit [1.3.1],,under 15 years old,38.8
+2019,Proportion of children/households receiving child/family cash benefit [1.3.1],,under 15 years old,41.5
+2020,Proportion of children/households receiving child/family cash benefit [1.3.1],,under 15 years old,42.3
+2021,Proportion of children/households receiving child/family cash benefit [1.3.1],,under 15 years old,44.4
+2022,Proportion of children/households receiving child/family cash benefit [1.3.1],,under 15 years old,47.4
+2023,Proportion of children/households receiving child/family cash benefit [1.3.1],,under 15 years old,47.8
+2024,Proportion of children/households receiving child/family cash benefit [1.3.1],,under 15 years old,47.6
+2016,Proportion of children/households receiving child/family cash benefit [1.3.1],Male,under 15 years old,29.5
+2017,Proportion of children/households receiving child/family cash benefit [1.3.1],Male,under 15 years old,31.9
+2018,Proportion of children/households receiving child/family cash benefit [1.3.1],Male,under 15 years old,34.6
+2019,Proportion of children/households receiving child/family cash benefit [1.3.1],Male,under 15 years old,36.3
+2020,Proportion of children/households receiving child/family cash benefit [1.3.1],Male,under 15 years old,37.1
+2021,Proportion of children/households receiving child/family cash benefit [1.3.1],Male,under 15 years old,46.9
+2022,Proportion of children/households receiving child/family cash benefit [1.3.1],Male,under 15 years old,49.5
+2023,Proportion of children/households receiving child/family cash benefit [1.3.1],Male,under 15 years old,49.9
+2024,Proportion of children/households receiving child/family cash benefit [1.3.1],Male,under 15 years old,49.7
+2016,Proportion of children/households receiving child/family cash benefit [1.3.1],Female,under 15 years old,36.5
+2017,Proportion of children/households receiving child/family cash benefit [1.3.1],Female,under 15 years old,39.7
+2018,Proportion of children/households receiving child/family cash benefit [1.3.1],Female,under 15 years old,43.4
+2019,Proportion of children/households receiving child/family cash benefit [1.3.1],Female,under 15 years old,47.4
+2020,Proportion of children/households receiving child/family cash benefit [1.3.1],Female,under 15 years old,48.1
+2021,Proportion of children/households receiving child/family cash benefit [1.3.1],Female,under 15 years old,41.8
+2022,Proportion of children/households receiving child/family cash benefit [1.3.1],Female,under 15 years old,45.2
+2023,Proportion of children/households receiving child/family cash benefit [1.3.1],Female,under 15 years old,45.6
+2024,Proportion of children/households receiving child/family cash benefit [1.3.1],Female,under 15 years old,45.5
+2018,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],,15 to 64 years old,0.9
+2019,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],,15 to 64 years old,3.3
+2020,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],,15 to 64 years old,7.3
+2021,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],,15 to 64 years old,7.1
+2022,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],,15 to 64 years old,3.2
+2023,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],,15 to 64 years old,6.0
+2024,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],,15 to 64 years old,8.4
+2018,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Male,15 to 64 years old,1.1
+2019,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Male,15 to 64 years old,3.3
+2020,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Male,15 to 64 years old,7.5
+2021,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Male,15 to 64 years old,7.5
+2022,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Male,15 to 64 years old,3.7
+2023,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Male,15 to 64 years old,6.1
+2024,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Male,15 to 64 years old,7.0
+2018,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Female,15 to 64 years old,0.7
+2019,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Female,15 to 64 years old,3.4
+2020,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Female,15 to 64 years old,7.1
+2021,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Female,15 to 64 years old,8.2
+2022,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Female,15 to 64 years old,2.8
+2023,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Female,15 to 64 years old,5.8
+2024,Proportion of unemployed persons receiving unemployment cash benefit [1.3.1],Female,15 to 64 years old,10.0
+2016,Proportion of mothers with newborns receiving maternity cash benefit [1.3.1],Female,,13.2
+2017,Proportion of mothers with newborns receiving maternity cash benefit [1.3.1],Female,,15.8
+2018,Proportion of mothers with newborns receiving maternity cash benefit [1.3.1],Female,,19.5
+2019,Proportion of mothers with newborns receiving maternity cash benefit [1.3.1],Female,,22.3
+2020,Proportion of mothers with newborns receiving maternity cash benefit [1.3.1],Female,,20.5
+2021,Proportion of mothers with newborns receiving maternity cash benefit [1.3.1],Female,,21.0
+2022,Proportion of mothers with newborns receiving maternity cash benefit [1.3.1],Female,,22.3
+2023,Proportion of mothers with newborns receiving maternity cash benefit [1.3.1],Female,,21.2
+2024,Proportion of mothers with newborns receiving maternity cash benefit [1.3.1],Female,,26.7
+2021,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],,,12.3
+2022,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],,,11.8
+2023,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],,,14.1
+2024,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],,,14.7
+2021,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],Male,,17.3
+2022,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],Male,,16.1
+2023,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],Male,,19.0
+2024,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],Male,,19.7
+2021,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],Female,,9.3
+2022,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],Female,,9.2
+2023,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],Female,,11.1
+2024,Proportion of population with severe disabilities receiving disability cash benefit [1.3.1],Female,,11.6
